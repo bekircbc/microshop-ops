@@ -29,4 +29,3 @@ spec:
             limits:
               memory: "48Mi"
               cpu: "50m"
-              
