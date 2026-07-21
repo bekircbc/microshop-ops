@@ -4,7 +4,7 @@ metadata:
   name: microshop-backend-ingress
   namespace: microshop
   annotations:
-    # Use "traefik" if relying on K3s default ingress controller, 
+    # Use "traefik" if relying on K3s default ingress controller,
     # or "nginx" if NGINX Ingress Controller is installed.
     kubernetes.io/ingress.class: "traefik"
 spec:
